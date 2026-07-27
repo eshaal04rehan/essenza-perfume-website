@@ -1,0 +1,439 @@
+/* =========================
+   ESSENZA PERFUMES
+   STYLE.CSS - PART 1
+   Cream • Brown • Gold Theme
+========================= */
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F8F5F0;
+    color:#3B2F2F;
+    line-height:1.6;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#EFE7DE;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#8B5E3C;
+    border-radius:20px;
+}
+
+/* Navbar */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:rgba(248,245,240,.96);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+    border-bottom:1px solid rgba(139,94,60,.25);
+}
+
+.logo{
+    font-family:'Cinzel',serif;
+    font-size:30px;
+    font-weight:700;
+    color:#8B5E3C;
+    letter-spacing:3px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#3B2F2F;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#D4AF37;
+}
+
+.cart{
+    color:#3B2F2F;
+    font-size:22px;
+    cursor:pointer;
+}
+
+#cart-count{
+    color:#8B5E3C;
+    font-weight:bold;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:
+    linear-gradient(rgba(248,245,240,.72),rgba(248,245,240,.82)),
+    url("https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=1600")
+    center/cover no-repeat;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-family:'Cinzel',serif;
+    font-size:60px;
+    color:#5A3E2B;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    color:#6A5647;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    background:#8B5E3C;
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#D4AF37;
+    color:#3B2F2F;
+    transform:translateY(-3px);
+}
+/* =========================
+   ESSENZA PERFUMES
+   STYLE.CSS - PART 2
+========================= */
+
+/* Products */
+
+.products{
+    padding:100px 8%;
+    background:#F8F5F0;
+}
+
+.products h2{
+    text-align:center;
+    font-family:'Cinzel',serif;
+    color:#8B5E3C;
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.product{
+    background:#FFFFFF;
+    border:1px solid rgba(139,94,60,.20);
+    border-radius:15px;
+    overflow:hidden;
+    transition:.4s;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.product:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(139,94,60,.20);
+}
+
+.product img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.product h3{
+    text-align:center;
+    margin-top:20px;
+    font-size:24px;
+    color:#3B2F2F;
+}
+
+.price{
+    text-align:center;
+    color:#8B5E3C;
+    font-size:20px;
+    margin:10px 0;
+    font-weight:600;
+}
+
+.cart-btn{
+    display:block;
+    width:80%;
+    margin:20px auto 25px;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    background:#8B5E3C;
+    color:#FFFFFF;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.cart-btn:hover{
+    background:#D4AF37;
+    color:#3B2F2F;
+}
+
+/* About Section */
+
+.about{
+    padding:100px 8%;
+    background:#EFE7DE;
+    text-align:center;
+}
+
+.about h2{
+    font-family:'Cinzel',serif;
+    font-size:42px;
+    color:#8B5E3C;
+    margin-bottom:25px;
+}
+
+.about p{
+    max-width:800px;
+    margin:auto;
+    font-size:18px;
+    color:#5C4A3D;
+    line-height:1.9;
+}
+
+/* Contact Section */
+
+.contact{
+    padding:100px 8%;
+    text-align:center;
+    background:#F8F5F0;
+}
+
+.contact h2{
+    font-family:'Cinzel',serif;
+    font-size:42px;
+    color:#8B5E3C;
+    margin-bottom:30px;
+}
+
+.contact p{
+    margin:15px 0;
+    color:#5C4A3D;
+    font-size:18px;
+}
+
+/* Footer */
+
+footer{
+    background:#3B2F2F;
+    text-align:center;
+    padding:25px;
+}
+
+footer p{
+    color:#F8F5F0;
+    font-size:15px;
+}
+.contact a{
+    color:#8B5E3C;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.contact a:hover{
+    color:#D4AF37;
+    text-decoration:underline;
+}
+
+
+/* =========================
+   SHOPPING CART
+========================= */
+
+.cart-panel{
+    position:fixed;
+    top:0;
+    right:-400px;
+    width:350px;
+    height:100%;
+    background:#FFFFFF;
+    box-shadow:-5px 0 20px rgba(0,0,0,.2);
+    padding:30px 20px;
+    transition:.4s;
+    z-index:2000;
+    overflow-y:auto;
+}
+
+.cart-panel.active{
+    right:0;
+}
+
+.cart-panel h2{
+    color:#8B5E3C;
+    margin-bottom:20px;
+    font-family:'Cinzel', serif;
+}
+
+#cart-items{
+    margin:20px 0;
+}
+
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+    padding-bottom:10px;
+    border-bottom:1px solid #ddd;
+}
+
+.cart-item button{
+    background:#8B5E3C;
+    color:#fff;
+    border:none;
+    padding:5px 10px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.cart-item button:hover{
+    background:#D4AF37;
+    color:#3B2F2F;
+}
+
+#checkout-btn{
+    width:100%;
+    padding:15px;
+    background:#8B5E3C;
+    color:#fff;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:20px;
+    transition:.3s;
+}
+
+#checkout-btn:hover{
+    background:#D4AF37;
+    color:#3B2F2F;
+}
+/* =========================
+   CHECKOUT SECTION
+========================= */
+
+.checkout{
+    padding:100px 8%;
+    background:#f8f1e7;
+    text-align:center;
+}
+
+.checkout h2{
+    font-family:'Cinzel',serif;
+    font-size:42px;
+    color:#8B5E3C;
+    margin-bottom:40px;
+}
+
+.checkout-container{
+    max-width:600px;
+    margin:auto;
+    background:#ffffff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+#checkout-form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    text-align:left;
+}
+
+#checkout-form label{
+    color:#3B2F2F;
+    font-weight:600;
+}
+
+#checkout-form input,
+#checkout-form textarea,
+#checkout-form select{
+
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    font-family:'Poppins',sans-serif;
+
+}
+
+#checkout-form textarea{
+    height:120px;
+    resize:none;
+}
+
+#checkout-form button{
+
+    margin-top:20px;
+    padding:15px;
+    background:#8B5E3C;
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+#checkout-form button:hover{
+
+    background:#D4AF37;
+    color:#3B2F2F;
+
+}
